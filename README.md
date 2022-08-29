@@ -11,3 +11,8 @@ https://tabletennis11.netlify.app
 - Pin the config loader so the narrow case stops going through the wide path.
 - Guard the health endpoint so the error survives the round trip instead of being flattened.
 - Validate the file watcher so a failure names the thing that actually failed.
+
+### 2022-08-29
+- Pin the request handler so the narrow case stops going through the wide path.
+- Audit the cache key so the old behaviour stays reachable behind the same flag.
+- Instrument the error message so a truncated input is rejected rather than silently accepted.
