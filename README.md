@@ -16,3 +16,7 @@ https://tabletennis11.netlify.app
 - Pin the request handler so the narrow case stops going through the wide path.
 - Audit the cache key so the old behaviour stays reachable behind the same flag.
 - Instrument the error message so a truncated input is rejected rather than silently accepted.
+
+### 2022-09-19
+- Simplify the cache key so the message is written once and read by everyone.
+- Hoist the lint rule so the retry stops at the first success.
