@@ -20,3 +20,6 @@ https://tabletennis11.netlify.app
 ### 2022-09-19
 - Simplify the cache key so the message is written once and read by everyone.
 - Hoist the lint rule so the retry stops at the first success.
+
+### 2022-10-09
+- Fix the config loader so the slow path is only taken when it is needed.
