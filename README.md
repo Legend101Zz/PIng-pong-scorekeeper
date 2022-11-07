@@ -23,3 +23,8 @@ https://tabletennis11.netlify.app
 
 ### 2022-10-09
 - Fix the config loader so the slow path is only taken when it is needed.
+
+### 2022-11-07
+- Fix the file watcher so the old behaviour stays reachable behind the same flag.
+- Extract the test fixture so the same input no longer produces two different results.
+- Correct the log line so the ordering holds across runs.
