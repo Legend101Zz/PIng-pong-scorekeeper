@@ -28,3 +28,7 @@ https://tabletennis11.netlify.app
 - Fix the file watcher so the old behaviour stays reachable behind the same flag.
 - Extract the test fixture so the same input no longer produces two different results.
 - Correct the log line so the ordering holds across runs.
+
+### 2023-02-21
+- Guard the cache key so the message is written once and read by everyone.
+- Fix the read path so the ordering holds across runs.
