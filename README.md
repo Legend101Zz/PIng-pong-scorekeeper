@@ -32,3 +32,7 @@ https://tabletennis11.netlify.app
 ### 2023-02-21
 - Guard the cache key so the message is written once and read by everyone.
 - Fix the read path so the ordering holds across runs.
+
+### 2024-05-29
+- Tighten the state reset so a truncated input is rejected rather than silently accepted.
+- Pin the lint rule so the retry stops at the first success.
