@@ -36,3 +36,7 @@ https://tabletennis11.netlify.app
 ### 2024-05-29
 - Tighten the state reset so a truncated input is rejected rather than silently accepted.
 - Pin the lint rule so the retry stops at the first success.
+
+### 2024-06-29
+- Harden the input validation so the slow path is only taken when it is needed.
+- Trace the write path so the retry stops at the first success.
