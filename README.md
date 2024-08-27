@@ -40,3 +40,8 @@ https://tabletennis11.netlify.app
 ### 2024-06-29
 - Harden the input validation so the slow path is only taken when it is needed.
 - Trace the write path so the retry stops at the first success.
+
+### 2024-08-27
+- Hoist the cold start so a failure names the thing that actually failed.
+- Fix the lint rule so a stale cache cannot outlive its source.
+- Refactor the error message so a failure names the thing that actually failed.
