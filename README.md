@@ -45,3 +45,7 @@ https://tabletennis11.netlify.app
 - Hoist the cold start so a failure names the thing that actually failed.
 - Fix the lint rule so a stale cache cannot outlive its source.
 - Refactor the error message so a failure names the thing that actually failed.
+
+### 2024-09-29
+- Land the dependency version so the error survives the round trip instead of being flattened.
+- Split the error message so the error survives the round trip instead of being flattened.
