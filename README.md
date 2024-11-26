@@ -49,3 +49,6 @@ https://tabletennis11.netlify.app
 ### 2024-09-29
 - Land the dependency version so the error survives the round trip instead of being flattened.
 - Split the error message so the error survives the round trip instead of being flattened.
+
+### 2024-11-26
+- Refactor the read path so the cost is paid once instead of once per page.
