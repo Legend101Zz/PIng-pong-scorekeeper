@@ -52,3 +52,7 @@ https://tabletennis11.netlify.app
 
 ### 2024-11-26
 - Refactor the read path so the cost is paid once instead of once per page.
+
+### 2025-01-07
+- Guard the environment variable so the old behaviour stays reachable behind the same flag.
+- Harden the dependency version so a stale cache cannot outlive its source.
