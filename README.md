@@ -56,3 +56,8 @@ https://tabletennis11.netlify.app
 ### 2025-01-07
 - Guard the environment variable so the old behaviour stays reachable behind the same flag.
 - Harden the dependency version so a stale cache cannot outlive its source.
+
+### 2025-04-10
+- Audit the cold start so the ordering holds across runs.
+- Rewrite the null check so the slow path is only taken when it is needed.
+- Rewrite the file watcher so a stale cache cannot outlive its source.
