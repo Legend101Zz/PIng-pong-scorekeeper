@@ -61,3 +61,7 @@ https://tabletennis11.netlify.app
 - Audit the cold start so the ordering holds across runs.
 - Rewrite the null check so the slow path is only taken when it is needed.
 - Rewrite the file watcher so a stale cache cannot outlive its source.
+
+### 2025-06-02
+- Audit the input validation so the message is written once and read by everyone.
+- Hoist the state reset so a truncated input is rejected rather than silently accepted.
