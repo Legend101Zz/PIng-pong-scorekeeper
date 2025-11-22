@@ -65,3 +65,8 @@ https://tabletennis11.netlify.app
 ### 2025-06-02
 - Audit the input validation so the message is written once and read by everyone.
 - Hoist the state reset so a truncated input is rejected rather than silently accepted.
+
+### 2025-11-22
+- Instrument the timing guard so the retry stops at the first success.
+- Extract the pagination cursor so the two paths can no longer disagree.
+- Land the file watcher so the slow path is only taken when it is needed.
